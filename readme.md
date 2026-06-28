@@ -1,54 +1,16 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/covid-19)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/covid-19?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/covid-19?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/Zd17bkkJyww?style=social)](https://youtu.be/Zd17bkkJyww)
+COVID-19 Tracker 🌍🦠
 
-  <br />
-  <br />
+COVID-19 Tracker is a responsive web application that provides real-time COVID-19 statistics using a public API. Users can view global and country-specific data, including confirmed cases, recoveries, deaths, and active cases through a clean and interactive dashboard.
 
-  <h2 align="center">COVID-19 - Corona Website</h2>
+🚀 Features
+🌎 Real-time global COVID-19 statistics
+🌍 Country-wise COVID-19 data
+📊 Displays confirmed cases, recoveries, deaths, and active cases
+🔍 Search countries instantly
+📱 Responsive design for desktop and mobile
+⚡ Fast API data fetching with dynamic updates
+🎨 Clean and user-friendly interface
 
-  COVID-19 is a fully responsive Corona website, <br />Responsive for all devices, build using HTML, CSS, and JavaScript.
-
-  <a href="https://codewithsadee.github.io/covid-19/"><strong>➥ Live Demo</strong></a>
-
-</div>
-
-<br />
-
-### Demo Screeshots
-
-![COVID-19 Desktop Demo](./readme-images/desktop.png "Desktop Demo")
-
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-### Run Locally
-
-To run **COVID-19** locally, run this command on your git bash:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/covid-19.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/covid-19.git
-```
-
-### Contact
-
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
-
-### License
-
-This project is **free to use** and does not contains any license.
+🛠️ Tech Stack
+Frontend: HTML5, CSS3, JavaScript (ES6)
+API: COVID-19 Public API
